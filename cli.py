@@ -12,7 +12,7 @@ import sys
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from attention import MultiHeadAttention, scaled_dot_product_attention, softmax  # noqa: E402
+from attention import MultiHeadAttention, softmax  # noqa: E402
 
 
 def fmt(M, nd=3):
@@ -41,7 +41,7 @@ def demo1_copy():
 def demo2_scalar_fit():
     print("\n=== Demo 2: fit a single scalar score-scale `a` by gradient descent ===")
     print("(Only `a` is learned; Q/K/V projections stay fixed at identity.)")
-    Q = K = V = np.eye(4)
+    Q = K = np.eye(4)
     S = (Q @ K.T) / np.sqrt(4.0)          # base scores
     Y = np.eye(4)                          # target weights: copy target
 

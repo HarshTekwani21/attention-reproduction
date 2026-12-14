@@ -1,5 +1,17 @@
 # Attention Reproduction (original code)
 
+[![CI](https://github.com/HarshTekwani21/attention-reproduction/actions/workflows/ci.yml/badge.svg)](https://github.com/HarshTekwani21/attention-reproduction/actions/workflows/ci.yml) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+## Install
+
+Python 3.10+ and NumPy. Clone the repo and install:
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q    # 6 tests
+python main.py         # run 3 demos, output -> outputs/attention_demo.txt
+```
+
 ## Paper
 - **Title:** Attention Is All You Need
 - **Authors:** Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin

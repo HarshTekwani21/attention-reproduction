@@ -52,8 +52,8 @@ class MultiHeadAttention:
 
     def set_identity_projections(self):
         """Hand-set all projections to identity (used in the toy demo)."""
-        I = np.eye(self.d_model)
-        self.Wq, self.Wk, self.Wv, self.Wo = I.copy(), I.copy(), I.copy(), I.copy()
+        eye = np.eye(self.d_model)
+        self.Wq, self.Wk, self.Wv, self.Wo = eye.copy(), eye.copy(), eye.copy(), eye.copy()
 
     def forward(self, X, causal=False):
         """X: (seq, d_model) -> (output (seq, d_model), weights (n_heads, seq, seq))"""
